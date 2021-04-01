@@ -1,23 +1,34 @@
-## 전제조건
+### Mapping
 
-@Controller 어노테이션이 붙은 클래스 에서만 사용이 가능하다.
+- 반드시 `@Controller` 어노테이션이 붙어있는 클래스 밑에서만 사용가능하다.
 
-### Mapping Annotation
+```java
+@GetMapping(url = "/hello")
+public String hello() {
+    return "hello.html";
+        }
+        
+@PostMapping(url = "/hello")
+public String hello() {
+        return "hiPost.html";
+        }
+```
 
-@GetMapping(url = "path")
-public void method();
+- 위와 같이 사용할 수 있으며 `/hello` 로 요청이 들어오면 `hello.html` 을 리턴해준다.
 
-해당 URL 에 대한 Get 요청이 들어올시 해당 method 를 자동으로 invoke 시킵니다.
+**리다이렉트 하는 법**
+```java
+@GetMapping(url = "/hello")
+public String hello() {
+    return "redirect:/hi";
+        }
 
-@PostMapping(url = "path")
-public void method();
+@PostMapping(url = "/hello")
+public String hello() {
+        return "redirect:hiPost";
+}
+```
 
-해당 URL 에 대한 Post 요청이 들어올시 해당 method 를 자동으로 invoke 시킵니다.
+- hi 라는 url 로 302 Redirect 가 가능하다.
 
-### 후에 만들어야 할 기능들..
-
-return "path"
-
-이렇게 할시 해당 path 의 자원을 넘겨주는 기능.. 이는 ViewResolver 나 ViewResolveHandler 등을 만들어 구현해야 할듯함.
-
-
+현재 버전까지는 View 만 Resolve 하는것이 가능하며, CSS 도 자동으로 가져온다.
