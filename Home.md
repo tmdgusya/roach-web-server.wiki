@@ -10,7 +10,7 @@
 
 - [MappingAnnotation 을 사용하는 방법](https://github.com/tmdgusya/roach-web-server/wiki/MappingAnnotation-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
-- [자동주입을 설명하는 방법](https://github.com/tmdgusya/roach-web-server/wiki/%EC%9E%90%EB%8F%99%EC%A3%BC%EC%9E%85%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- [자동주입을 사용하는 방법](https://github.com/tmdgusya/roach-web-server/wiki/%EC%9E%90%EB%8F%99%EC%A3%BC%EC%9E%85%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 
 ## 기술 문서
 
