@@ -12,16 +12,3 @@ public class TestBean {
     
 }
 ```
-
-## AutoWired 를 통한 자동 주입
-
-- 현재는 Field Injection 만 가능한 상태입니다.
-
-생성자 인젝션, 수정자 인젝션은 후에 도입할 예정입니다.(수정자는 사실 잘 모르겠습니다..)
-
-- 빈에 등록되어 있다면 자동으로 빈을 등록해줍니다.
-
-```java
-@AutoWired
-public Bean1 bean1;
-```
