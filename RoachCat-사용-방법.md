@@ -9,3 +9,7 @@
 - [Bean 을 등록하는 방법](https://github.com/tmdgusya/roach-web-server/wiki/Bean-%EC%B6%94%EA%B0%80-%EB%B0%A9%EB%B2%95)
 
 - [MappingAnnotation 을 사용하는 방법](https://github.com/tmdgusya/roach-web-server/wiki/MappingAnnotation-%EC%82%AC%EC%9A%A9%EB%B2%95)
+
+## 기술 문서
+
+- [TheadPool 을 선택할때 고려했던 부분들](https://github.com/tmdgusya/roach-web-server/wiki/ThreadPool-%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%A0%EB%95%8C-%EA%B3%A0%EB%A0%A4%ED%96%88%EB%8D%98-%EC%82%AC%ED%95%AD)
