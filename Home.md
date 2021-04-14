@@ -15,3 +15,5 @@
 ## 기술 문서
 
 - [TheadPool 을 선택할때 고려했던 부분들](https://github.com/tmdgusya/roach-web-server/wiki/ThreadPool-%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%A0%EB%95%8C-%EA%B3%A0%EB%A0%A4%ED%96%88%EB%8D%98-%EC%82%AC%ED%95%AD)
+
+- [HttpRequest 를 단일 책임 원칙으로서 분리해내면서 배운점](https://github.com/tmdgusya/roach-web-server/wiki/HttpRequest-%EB%A5%BC-%EB%8B%A8%EC%9D%BC-%EC%B1%85%EC%9E%84-%EC%9B%90%EC%B9%99%EC%9C%BC%EB%A1%9C%EC%84%9C-%EB%B6%84%EB%A6%AC%ED%95%B4%EB%82%B4%EB%A9%B4%EC%84%9C-%EB%B0%B0%EC%9A%B4%EC%A0%90.)
